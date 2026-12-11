@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grokbot-everything"
+version = "0.1.0"
+description = "Prompt + workflow toolkit and tiny xAI Responses API runner for Grok-centered agent systems"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Community"}]
+dependencies = []
+
+[project.scripts]
+grokbot-everything = "grokbot_everything.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grokbot_everything*"]

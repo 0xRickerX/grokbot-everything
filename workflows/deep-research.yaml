@@ -1,0 +1,8 @@
+name: deep-research
+roles:
+  scout: "map the question"
+  primary_source_hunter: "find original evidence"
+  skeptic: "find contradictions and counterexamples"
+  deduplicator: "collapse copied/repeated claims"
+  synthesizer: "merge with confidence labels"
+output_sections: [findings, contradictions, unknowns, source_table, next_search]

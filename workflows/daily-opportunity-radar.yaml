@@ -1,0 +1,15 @@
+name: daily-opportunity-radar
+objective: "Find a small number of high-value opportunities from public sources and prepare next actions."
+schedule:
+  start: "23:00"
+  deliver: "08:00"
+roles:
+  scout: "find new jobs, clients, tools, deals, market shifts or useful openings"
+  filter: "remove repeats, stale items and obvious bad fits"
+  analyst: "score upside, effort, urgency, evidence and reversibility"
+  verifier: "check the top claims and attach source receipts"
+  planner: "prepare one concrete next step for each shortlisted item"
+output:
+  max_items: 10
+  fields: [opportunity, why_now, evidence, upside, effort, next_step, approval_needed]
+approval_required_for: [contact, purchase, publish, apply, send]

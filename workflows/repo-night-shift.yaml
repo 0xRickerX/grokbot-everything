@@ -1,0 +1,15 @@
+name: repo-night-shift
+objective: "Reduce a bounded issue queue while keeping a human merge gate."
+roles:
+  scanner: "find reproducible issues in the requested scope"
+  triage: "remove duplicates, noise and out-of-scope findings"
+  sizer: "reject changes that exceed the risk/diff budget"
+  fixer: "produce minimal patches"
+  verifier: "run tests and attempt to break patches"
+  reporter: "write one morning log with evidence"
+rules:
+  auto_merge: false
+  destructive_actions: false
+  secrets_in_logs: false
+  max_diff_lines: 250
+output: [issues_closed, prs_ready, tests, rejected_items, unresolved_risks, morning_log]

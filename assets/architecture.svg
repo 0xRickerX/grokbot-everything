@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 1600 880">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+<rect width="1600" height="880" rx="30" fill="#08080d"/>
+<text x="80" y="90" fill="#fff" font-family="Arial" font-size="48" font-weight="700">Architecture</text>
+<text x="80" y="132" fill="#9ca3af" font-family="Arial" font-size="22">A Grok-centered operating layer with explicit roles and human approval gates.</text>
+<g font-family="Arial">
+<rect x="80" y="200" width="260" height="520" rx="26" fill="#101018" stroke="#2a2a35"/><text x="210" y="248" text-anchor="middle" fill="#a78bfa" font-size="22" font-weight="700">INPUTS</text>
+<g fill="#fff" font-size="24"><text x="120" y="320">goal</text><text x="120" y="390">files / notes</text><text x="120" y="460">web / X</text><text x="120" y="530">repo / code</text><text x="120" y="600">schedule</text><text x="120" y="670">approval rules</text></g>
+<rect x="450" y="260" width="300" height="400" rx="34" fill="#12101d" stroke="#7c3aed" stroke-width="3"/><text x="600" y="330" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">GROK ROUTER</text><text x="600" y="375" text-anchor="middle" fill="#a78bfa" font-size="20">classify → plan → delegate</text>
+<g fill="#d1d5db" font-size="21"><text x="505" y="450">• choose route</text><text x="505" y="500">• attach tools</text><text x="505" y="550">• define evidence</text><text x="505" y="600">• set stop conditions</text></g>
+<g fill="#101018" stroke="#343442"><rect x="855" y="200" width="280" height="135" rx="24"/><rect x="1190" y="200" width="280" height="135" rx="24"/><rect x="855" y="390" width="280" height="135" rx="24"/><rect x="1190" y="390" width="280" height="135" rx="24"/><rect x="1022" y="580" width="280" height="135" rx="24"/></g>
+<g text-anchor="middle"><text x="995" y="252" fill="#fff" font-size="27" font-weight="700">SCOUT</text><text x="995" y="292" fill="#9ca3af" font-size="18">finds evidence</text><text x="1330" y="252" fill="#fff" font-size="27" font-weight="700">BUILDER</text><text x="1330" y="292" fill="#9ca3af" font-size="18">creates artifact</text><text x="995" y="442" fill="#fff" font-size="27" font-weight="700">SKEPTIC</text><text x="995" y="482" fill="#9ca3af" font-size="18">attacks assumptions</text><text x="1330" y="442" fill="#fff" font-size="27" font-weight="700">VERIFIER</text><text x="1330" y="482" fill="#9ca3af" font-size="18">tests claims</text><text x="1162" y="632" fill="#fff" font-size="27" font-weight="700">SYNTHESIZER</text><text x="1162" y="672" fill="#9ca3af" font-size="18">merges, keeps conflicts</text></g>
+<g stroke="url(#g)" stroke-width="5" fill="none"><path d="M340 460H450"/><path d="M750 460H820V267H855"/><path d="M820 460V458H855"/><path d="M820 460V267H1190"/><path d="M820 460H1190"/><path d="M995 335V580"/><path d="M1330 335V580"/><path d="M995 525V580"/><path d="M1330 525V580"/></g>
+</g>
+<rect x="80" y="785" width="1440" height="1" fill="#282833"/><text x="80" y="830" fill="#d1d5db" font-family="Arial" font-size="21">External / expensive / irreversible actions stop at the approval gate.</text>
+</svg>

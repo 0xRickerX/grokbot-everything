@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540">
+<rect width="1600" height="540" rx="30" fill="#0a0a0f"/>
+<text x="70" y="78" fill="#fff" font-family="Arial" font-size="42" font-weight="700">The loop</text>
+<text x="70" y="116" fill="#9ca3af" font-family="Arial" font-size="20">The system grows only when a new role reduces time or error.</text>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#12121a" stroke="#31313d"><rect x="60" y="200" width="190" height="110" rx="22"/><rect x="310" y="200" width="190" height="110" rx="22"/><rect x="560" y="200" width="190" height="110" rx="22"/><rect x="810" y="200" width="190" height="110" rx="22"/><rect x="1060" y="200" width="190" height="110" rx="22"/><rect x="1310" y="200" width="230" height="110" rx="22"/></g>
+<g fill="#fff" font-size="25" font-weight="700"><text x="155" y="255">GOAL</text><text x="405" y="255">ROUTE</text><text x="655" y="255">WORK</text><text x="905" y="255">VERIFY</text><text x="1155" y="255">APPROVE</text><text x="1425" y="255">REMEMBER</text></g>
+<g fill="#9ca3af" font-size="16"><text x="155" y="286">one objective</text><text x="405" y="286">choose lanes</text><text x="655" y="286">parallel roles</text><text x="905" y="286">evidence</text><text x="1155" y="286">human gate</text><text x="1425" y="286">compact context</text></g>
+<g stroke="#8b5cf6" stroke-width="4" fill="none"><path d="M250 255H310"/><path d="M500 255H560"/><path d="M750 255H810"/><path d="M1000 255H1060"/><path d="M1250 255H1310"/></g>
+<path d="M1425 330 C1425 430 405 440 405 330" fill="none" stroke="#22d3ee" stroke-width="4" stroke-dasharray="10 10"/><text x="915" y="455" fill="#67e8f9" font-family="Arial" font-size="18" text-anchor="middle">carry forward only what changes the next decision</text>
+</g>
+</svg>
